@@ -1,40 +1,231 @@
 {
-  "version": 1,
-  "project": "Audio extraction",
-  "source": "https://youtu.be/wxRnzA24Iys",
-  "instructions": "Read-only diagnostics. Return JSON with answers keyed by ID; each answer contains status and finding. Do not include credentials.",
-  "questions": [
+  "version": 3,
+  "title": "Property due diligence questionnaire",
+  "sections": [
     {
-      "id": "system",
-      "question": "OS, CPU, RAM and free storage?"
+      "title": "Estate and negotiations",
+      "questions": [
+        {
+          "id": "probate",
+          "question": "What is the current status of probate?",
+          "type": "text"
+        },
+        {
+          "id": "estate_close",
+          "question": "When can the estate legally close?",
+          "type": "text"
+        },
+        {
+          "id": "appraisal",
+          "question": "What was the probate appraisal value?",
+          "type": "text"
+        },
+        {
+          "id": "auction",
+          "question": "What happened with the November auction?",
+          "type": "text"
+        },
+        {
+          "id": "offers",
+          "question": "Have there been any serious offers?",
+          "type": "yn"
+        },
+        {
+          "id": "price",
+          "question": "How negotiable is the asking price?",
+          "type": "text"
+        },
+        {
+          "id": "spring",
+          "question": "Would the estate entertain a spring 2027 closing?",
+          "type": "yn"
+        },
+        {
+          "id": "contingency",
+          "question": "Would they accept a home-sale contingency?",
+          "type": "yn"
+        }
+      ]
     },
     {
-      "id": "tools",
-      "question": "Installed audio tools, versions and paths?"
+      "title": "In-law suite",
+      "questions": [
+        {
+          "id": "entrance",
+          "question": "Does it have a separate entrance?",
+          "type": "yn"
+        },
+        {
+          "id": "independent",
+          "question": "Is it a fully independent living space?",
+          "type": "yn"
+        },
+        {
+          "id": "kitchen",
+          "question": "Does it have a full kitchen and bathroom?",
+          "type": "yn"
+        },
+        {
+          "id": "legal",
+          "question": "Is it legally recognized as a separate dwelling?",
+          "type": "yn"
+        },
+        {
+          "id": "utilities",
+          "question": "Are heating and utilities independent?",
+          "type": "yn"
+        },
+        {
+          "id": "expansion",
+          "question": "Could additional living quarters be developed?",
+          "type": "yn"
+        }
+      ]
     },
     {
-      "id": "source",
-      "question": "Video title, duration and available audio formats?"
+      "title": "House and mechanical systems",
+      "questions": [
+        {
+          "id": "sqft",
+          "question": "What is the actual finished square footage?",
+          "type": "text"
+        },
+        {
+          "id": "roof",
+          "question": "How old is the roof?",
+          "type": "text"
+        },
+        {
+          "id": "heat",
+          "question": "What is the primary heating system?",
+          "type": "text"
+        },
+        {
+          "id": "ac",
+          "question": "Is there central air conditioning?",
+          "type": "yn"
+        },
+        {
+          "id": "monthly",
+          "question": "What are the average monthly utility costs?",
+          "type": "text"
+        },
+        {
+          "id": "solar",
+          "question": "Are the solar panels owned or leased?",
+          "type": "text"
+        },
+        {
+          "id": "septic",
+          "question": "How old is the septic system?",
+          "type": "text"
+        },
+        {
+          "id": "structure",
+          "question": "Are there any known structural or foundation issues?",
+          "type": "yn"
+        },
+        {
+          "id": "water",
+          "question": "Is there any history of water intrusion or flooding?",
+          "type": "yn"
+        },
+        {
+          "id": "systems",
+          "question": "How old are the electrical and plumbing systems?",
+          "type": "text"
+        }
+      ]
     },
     {
-      "id": "quality",
-      "question": "Best audio codec, bitrate, sample rate and channels?"
+      "title": "Barns and property",
+      "questions": [
+        {
+          "id": "barns",
+          "question": "What are the dimensions of all three barns?",
+          "type": "text"
+        },
+        {
+          "id": "barn_services",
+          "question": "Do they have electricity, water or heat?",
+          "type": "text"
+        },
+        {
+          "id": "amps",
+          "question": "What amperage is available?",
+          "type": "text"
+        },
+        {
+          "id": "zoning",
+          "question": "What is the property’s zoning?",
+          "type": "text"
+        },
+        {
+          "id": "business",
+          "question": "Are home-based businesses permitted?",
+          "type": "yn"
+        },
+        {
+          "id": "restrictions",
+          "question": "Are there any deed restrictions or easements?",
+          "type": "yn"
+        },
+        {
+          "id": "boundaries",
+          "question": "Where exactly are the property boundaries?",
+          "type": "text"
+        },
+        {
+          "id": "creek",
+          "question": "Has the creek ever flooded?",
+          "type": "yn"
+        },
+        {
+          "id": "agreements",
+          "question": "Are there any shared access or agricultural agreements with neighboring properties?",
+          "type": "yn"
+        }
+      ]
     },
     {
-      "id": "extraction",
-      "question": "Lossless extraction commands and blockers?"
-    },
-    {
-      "id": "restoration",
-      "question": "Available restoration tools?"
-    },
-    {
-      "id": "stems",
-      "question": "Local instrument separation capabilities?"
-    },
-    {
-      "id": "workflow",
-      "question": "Recommended nondestructive archival and editing workflow?"
+      "title": "Additional information",
+      "questions": [
+        {
+          "id": "taxes",
+          "question": "What are the actual annual property taxes?",
+          "type": "text"
+        },
+        {
+          "id": "equipment",
+          "question": "What equipment and appliances remain?",
+          "type": "text"
+        },
+        {
+          "id": "inspections",
+          "question": "Are there any existing inspection reports?",
+          "type": "yn"
+        },
+        {
+          "id": "survey",
+          "question": "Is a property survey available?",
+          "type": "yn"
+        },
+        {
+          "id": "floorplan",
+          "question": "Is a floor plan available?",
+          "type": "yn"
+        },
+        {
+          "id": "vacant",
+          "question": "How long has the property been vacant?",
+          "type": "text"
+        },
+        {
+          "id": "repairs",
+          "question": "Are there any known repairs or outstanding maintenance issues?",
+          "type": "yn"
+        }
+      ]
     }
   ]
 }
