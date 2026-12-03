@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "project": "Audio extraction",
+  "source": "https://youtu.be/wxRnzA24Iys",
+  "instructions": "Read-only diagnostics. Return JSON with answers keyed by ID; each answer contains status and finding. Do not include credentials.",
+  "questions": [
+    {
+      "id": "system",
+      "question": "OS, CPU, RAM and free storage?"
+    },
+    {
+      "id": "tools",
+      "question": "Installed audio tools, versions and paths?"
+    },
+    {
+      "id": "source",
+      "question": "Video title, duration and available audio formats?"
+    },
+    {
+      "id": "quality",
+      "question": "Best audio codec, bitrate, sample rate and channels?"
+    },
+    {
+      "id": "extraction",
+      "question": "Lossless extraction commands and blockers?"
+    },
+    {
+      "id": "restoration",
+      "question": "Available restoration tools?"
+    },
+    {
+      "id": "stems",
+      "question": "Local instrument separation capabilities?"
+    },
+    {
+      "id": "workflow",
+      "question": "Recommended nondestructive archival and editing workflow?"
+    }
+  ]
+}
