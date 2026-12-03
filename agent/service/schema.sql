@@ -1,0 +1,2 @@
+CREATE TABLE IF NOT EXISTS messages (id TEXT PRIMARY KEY, question TEXT NOT NULL, answer TEXT, status TEXT NOT NULL CHECK(status IN ('pending','processing','answered')), created_at TEXT NOT NULL, answered_at TEXT, claim TEXT, lease_until TEXT);
+CREATE INDEX IF NOT EXISTS queue_status ON messages(status,created_at);
