@@ -7,42 +7,27 @@
       "questions": [
         {
           "id": "probate",
-          "question": "What is the current status of probate?",
-          "type": "text"
-        },
-        {
-          "id": "estate_close",
-          "question": "When can the estate legally close?",
+          "question": "What is the probate status and earliest legal closing date?",
           "type": "text"
         },
         {
           "id": "appraisal",
-          "question": "What was the probate appraisal value?",
+          "question": "What was the probate appraisal value and outcome of the November auction?",
           "type": "text"
-        },
-        {
-          "id": "auction",
-          "question": "What happened with the November auction?",
-          "type": "text"
-        },
-        {
-          "id": "offers",
-          "question": "Have there been any serious offers?",
-          "type": "yn"
         },
         {
           "id": "price",
-          "question": "How negotiable is the asking price?",
+          "question": "How flexible is the asking price, and have there been serious offers?",
           "type": "text"
         },
         {
           "id": "spring",
-          "question": "Would the estate entertain a spring 2027 closing?",
+          "question": "Would the estate consider a spring 2027 closing?",
           "type": "yn"
         },
         {
           "id": "contingency",
-          "question": "Would they accept a home-sale contingency?",
+          "question": "Would the estate accept a home-sale contingency?",
           "type": "yn"
         }
       ]
@@ -51,33 +36,18 @@
       "title": "In-law suite",
       "questions": [
         {
-          "id": "entrance",
-          "question": "Does it have a separate entrance?",
-          "type": "yn"
-        },
-        {
-          "id": "independent",
-          "question": "Is it a fully independent living space?",
-          "type": "yn"
-        },
-        {
-          "id": "kitchen",
-          "question": "Does it have a full kitchen and bathroom?",
-          "type": "yn"
-        },
-        {
           "id": "legal",
-          "question": "Is it legally recognized as a separate dwelling?",
-          "type": "yn"
+          "question": "Is the in-law suite legally approved as a separate dwelling, and what bedroom count is approved?",
+          "type": "text"
         },
         {
           "id": "utilities",
-          "question": "Are heating and utilities independent?",
+          "question": "Are the suite's heating and utilities independent?",
           "type": "yn"
         },
         {
           "id": "expansion",
-          "question": "Could additional living quarters be developed?",
+          "question": "Could additional living quarters legally be developed?",
           "type": "yn"
         }
       ]
@@ -92,18 +62,13 @@
         },
         {
           "id": "roof",
-          "question": "How old is the roof?",
+          "question": "Age and condition of roof, electrical and plumbing systems?",
           "type": "text"
         },
         {
           "id": "heat",
-          "question": "What is the primary heating system?",
+          "question": "What heating and cooling systems serve the house?",
           "type": "text"
-        },
-        {
-          "id": "ac",
-          "question": "Is there central air conditioning?",
-          "type": "yn"
         },
         {
           "id": "monthly",
@@ -112,28 +77,18 @@
         },
         {
           "id": "solar",
-          "question": "Are the solar panels owned or leased?",
+          "question": "Are solar panels owned or leased? Any outstanding obligations?",
           "type": "text"
         },
         {
           "id": "septic",
-          "question": "How old is the septic system?",
+          "question": "Septic age, condition, approved bedroom capacity and available permits?",
           "type": "text"
         },
         {
           "id": "structure",
-          "question": "Are there any known structural or foundation issues?",
+          "question": "Any known structural, foundation, water intrusion or major maintenance issues?",
           "type": "yn"
-        },
-        {
-          "id": "water",
-          "question": "Is there any history of water intrusion or flooding?",
-          "type": "yn"
-        },
-        {
-          "id": "systems",
-          "question": "How old are the electrical and plumbing systems?",
-          "type": "text"
         }
       ]
     },
@@ -142,47 +97,22 @@
       "questions": [
         {
           "id": "barns",
-          "question": "What are the dimensions of all three barns?",
-          "type": "text"
-        },
-        {
-          "id": "barn_services",
-          "question": "Do they have electricity, water or heat?",
-          "type": "text"
-        },
-        {
-          "id": "amps",
-          "question": "What amperage is available?",
+          "question": "Dimensions, utilities and available electrical amperage of each barn?",
           "type": "text"
         },
         {
           "id": "zoning",
-          "question": "What is the property’s zoning?",
+          "question": "What is the zoning, and are home-based businesses permitted in the barns?",
           "type": "text"
-        },
-        {
-          "id": "business",
-          "question": "Are home-based businesses permitted?",
-          "type": "yn"
         },
         {
           "id": "restrictions",
-          "question": "Are there any deed restrictions or easements?",
+          "question": "Any easements, deed restrictions, shared access or agricultural agreements?",
           "type": "yn"
-        },
-        {
-          "id": "boundaries",
-          "question": "Where exactly are the property boundaries?",
-          "type": "text"
         },
         {
           "id": "creek",
-          "question": "Has the creek ever flooded?",
-          "type": "yn"
-        },
-        {
-          "id": "agreements",
-          "question": "Are there any shared access or agricultural agreements with neighboring properties?",
+          "question": "Any known creek flooding or floodplain concerns?",
           "type": "yn"
         }
       ]
@@ -202,30 +132,20 @@
         },
         {
           "id": "inspections",
-          "question": "Are there any existing inspection reports?",
-          "type": "yn"
-        },
-        {
-          "id": "survey",
-          "question": "Is a property survey available?",
-          "type": "yn"
-        },
-        {
-          "id": "floorplan",
-          "question": "Is a floor plan available?",
+          "question": "Are any inspection reports or floor plans available?",
           "type": "yn"
         },
         {
           "id": "vacant",
           "question": "How long has the property been vacant?",
           "type": "text"
-        },
-        {
-          "id": "repairs",
-          "question": "Are there any known repairs or outstanding maintenance issues?",
-          "type": "yn"
         }
       ]
     }
+  ],
+  "property": "9156 Chippewa Road, Lodi, OH 44254",
+  "knownConditions": [
+    "Offered as-is (per agent)",
+    "Property has not been surveyed (per agent)"
   ]
 }
