@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "title": "Property purchase — legal and move-in due diligence",
   "property": "9156 Chippewa Road, Lodi, OH 44254",
   "knownConditions": [
@@ -13,27 +13,56 @@
         {
           "id": "probate",
           "question": "What is the probate case number and current status? Who is the estate attorney or authorized representative?",
-          "type": "text"
+          "type": "text",
+          "options": [
+            "Already discussed",
+            "Unknown",
+            "Not applicable"
+          ]
         },
         {
           "id": "authority",
           "question": "Is the estate currently authorized to enter a purchase agreement and sell the property?",
-          "type": "yn"
+          "type": "yn",
+          "options": [
+            "Yes",
+            "No",
+            "Already discussed",
+            "Unknown",
+            "Not applicable"
+          ]
         },
         {
           "id": "liens",
           "question": "Are there known liens, mortgages, judgments, unpaid taxes, assessments or creditor claims affecting the sale?",
-          "type": "yn"
+          "type": "yn",
+          "options": [
+            "Yes",
+            "No",
+            "Already discussed",
+            "Unknown",
+            "Not applicable"
+          ]
         },
         {
           "id": "clearance",
           "question": "What legal or title matters remain unresolved, how will they be cleared, and when is clear, insurable title expected?",
-          "type": "text"
+          "type": "text",
+          "options": [
+            "Already discussed",
+            "Unknown",
+            "Not applicable"
+          ]
         },
         {
           "id": "closing",
           "question": "What is the earliest realistic closing date (spring or summer 2027)? Please give an approximate month and any factors that could delay it.",
-          "type": "text"
+          "type": "text",
+          "options": [
+            "Already discussed",
+            "Unknown",
+            "Not applicable"
+          ]
         }
       ]
     },
@@ -43,27 +72,62 @@
         {
           "id": "contingency",
           "question": "Would the estate accept a purchase agreement contingent on the sale of our current home and obtaining financing?",
-          "type": "yn"
+          "type": "yn",
+          "options": [
+            "Yes",
+            "No",
+            "Already discussed",
+            "Unknown",
+            "Not applicable"
+          ]
         },
         {
           "id": "delayed",
           "question": "Would the estate consider entering into a purchase agreement now with a delayed closing?",
-          "type": "yn"
+          "type": "yn",
+          "options": [
+            "Yes",
+            "No",
+            "Already discussed",
+            "Unknown",
+            "Not applicable"
+          ]
         },
         {
           "id": "occupancy",
-          "question": "Would early occupancy under a written agreement be considered once financing is secured? If so, what is the earliest possible date and what conditions apply?",
-          "type": "text"
+          "question": "Would early occupancy under a written agreement be considered once financing is secured? If yes, please provide the earliest possible date and conditions.",
+          "type": "yn",
+          "options": [
+            "Yes",
+            "No",
+            "Already discussed",
+            "Unknown",
+            "Not applicable"
+          ]
         },
         {
           "id": "price",
           "question": "Is the asking price negotiable?",
-          "type": "yn"
+          "type": "yn",
+          "options": [
+            "Yes",
+            "No",
+            "Already discussed",
+            "Unknown",
+            "Not applicable"
+          ]
         },
         {
           "id": "inspection",
           "question": "Would the estate permit buyer-paid independent home and septic inspections before commitment, with a contractual right to terminate if results are unsatisfactory?",
-          "type": "yn"
+          "type": "yn",
+          "options": [
+            "Yes",
+            "No",
+            "Already discussed",
+            "Unknown",
+            "Not applicable"
+          ]
         }
       ]
     },
@@ -73,22 +137,44 @@
         {
           "id": "septic",
           "question": "What are the septic system's age, condition, approved bedroom capacity (including the in-law suite), permit history and most recent inspection results?",
-          "type": "text"
+          "type": "text",
+          "options": [
+            "Already discussed",
+            "Unknown",
+            "Not applicable"
+          ]
         },
         {
           "id": "septic_issues",
           "question": "Are there known septic violations, failures, required upgrades, replacement orders or mandatory sewer connection requirements?",
-          "type": "yn"
+          "type": "yn",
+          "options": [
+            "Yes",
+            "No",
+            "Already discussed",
+            "Unknown",
+            "Not applicable"
+          ]
         },
         {
           "id": "well",
           "question": "Why was the original well capped and municipal water installed? Was there a water-quality, contamination, supply or other issue?",
-          "type": "text"
+          "type": "text",
+          "options": [
+            "Already discussed",
+            "Unknown",
+            "Not applicable"
+          ]
         },
         {
           "id": "environment",
           "question": "Are there known environmental concerns, water-test results, well abandonment records, or unpaid water/sewer connection charges or assessments?",
-          "type": "text"
+          "type": "text",
+          "options": [
+            "Already discussed",
+            "Unknown",
+            "Not applicable"
+          ]
         }
       ]
     },
@@ -98,22 +184,50 @@
         {
           "id": "legal",
           "question": "Are the main house and in-law suite legally approved for their existing residential use and occupancy?",
-          "type": "yn"
+          "type": "yn",
+          "options": [
+            "Yes",
+            "No",
+            "Already discussed",
+            "Unknown",
+            "Not applicable"
+          ]
         },
         {
           "id": "county",
           "question": "Are there outstanding permits, code violations, unapproved improvements, easements, floodplain restrictions or county orders that could prevent occupancy or require significant expense?",
-          "type": "yn"
+          "type": "yn",
+          "options": [
+            "Yes",
+            "No",
+            "Already discussed",
+            "Unknown",
+            "Not applicable"
+          ]
         },
         {
           "id": "zoning",
           "question": "Does zoning allow a painting contractor's home-based business and commercial equipment storage in the barns?",
-          "type": "yn"
+          "type": "yn",
+          "options": [
+            "Yes",
+            "No",
+            "Already discussed",
+            "Unknown",
+            "Not applicable"
+          ]
         },
         {
           "id": "critical",
           "question": "Are there known major defects or nonoperational essential systems (roof, foundation, heating, plumbing, electrical), or solar leases/financing obligations, that could affect occupancy, insurance or financing?",
-          "type": "yn"
+          "type": "yn",
+          "options": [
+            "Yes",
+            "No",
+            "Already discussed",
+            "Unknown",
+            "Not applicable"
+          ]
         }
       ]
     }
