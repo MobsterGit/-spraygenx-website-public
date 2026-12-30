@@ -29,7 +29,7 @@ jobs:
           python-version: '3.12'
 
       - name: Install metadata inspection support
-        run: python -m pip install --disable-pip-version-check pillow pillow-heif
+        run: python -m pip install --disable-pip-version-check 'Pillow==13.0.0' pillow-heif
 
       - name: Compare complete base and proposed trees
         env:

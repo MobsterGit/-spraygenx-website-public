@@ -35,7 +35,7 @@ jobs:
       - name: Install image conversion tools
         run: |
           python -m pip install --upgrade pip
-          python -m pip install pillow pillow-heif
+          python -m pip install 'Pillow==13.0.0' pillow-heif
 
       - name: Convert inbox images to web JPEG
         run: python tools/convert_inbox_images.py

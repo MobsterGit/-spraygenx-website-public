@@ -3,6 +3,7 @@ name: Process Gallery Images
 on:
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
       - 'upload-inbox/**'
       - 'tools/process_gallery.py'
@@ -14,6 +15,7 @@ permissions:
 
 jobs:
   process-gallery:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
 
     steps:
