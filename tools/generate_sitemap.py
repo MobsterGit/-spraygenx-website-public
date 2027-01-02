@@ -23,6 +23,7 @@ EXCLUDED_DIRECTORIES = {
     ".git",
     ".github",
     "archive",
+    "bassday",  # Separate non-painting site; not part of the Spray GenX business sitemap.
     "dev",
     "manager",
     "node_modules",
