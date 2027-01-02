@@ -1,10 +1,10 @@
 document.querySelectorAll('[data-year]').forEach(el=>{el.textContent=new Date().getFullYear()});
 document.querySelectorAll('.top-note').forEach(el=>{el.textContent='Commercial - Residential - Industrial Painting and Refinishing • Northeast Ohio'});
-if(!document.querySelector('link[href^="mobile-polish.css"]')){const polish=document.createElement('link');polish.rel='stylesheet';polish.href='mobile-polish.css?ts='+Date.now();document.head.appendChild(polish);}
-if(!document.querySelector('link[rel="icon"]')){const fav=document.createElement('link');fav.rel='icon';fav.type='image/svg+xml';fav.href='favicon.svg';document.head.appendChild(fav);}
+if(!document.querySelector('link[href*="mobile-polish.css"]')){const polish=document.createElement('link');polish.rel='stylesheet';polish.href='/mobile-polish.css';document.head.appendChild(polish);}
+if(!document.querySelector('link[rel="icon"]')){const fav=document.createElement('link');fav.rel='icon';fav.type='image/svg+xml';fav.href='/favicon.svg';document.head.appendChild(fav);}
 (function(){const id='G-XN257ZSZ7H';if(window.__sgxGaLoaded)return;window.__sgxGaLoaded=true;window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}window.gtag=gtag;gtag('js',new Date());gtag('config',id);const ga=document.createElement('script');ga.async=true;ga.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.appendChild(ga);})();
-fetch('data/site-settings.json?ts='+Date.now()).then(r=>r.ok?r.json():null).then(s=>{if(s&&s.logo){document.querySelectorAll('.brand-logo,.footer-logo').forEach(img=>{img.src=s.logo+'?ts='+Date.now();});}}).catch(()=>{});
-document.querySelectorAll('.footer-grid').forEach(grid=>{const copy=grid.children&&grid.children[1];if(copy){copy.innerHTML='© <span data-year>'+new Date().getFullYear()+'</span> Spray GenX LLC. Professional Painting • Refinishing • Commercial Coatings <span class="footer-inline-links"><span>•</span><a href="gallery.html">Portfolio</a><span>•</span><a href="photo-library.html">Image Library</a></span>';}});
+fetch('/data/site-settings.json?ts='+Date.now()).then(r=>r.ok?r.json():null).then(s=>{if(s&&s.logo){document.querySelectorAll('.brand-logo,.footer-logo').forEach(img=>{img.src=new URL(s.logo,location.origin+'/').href;});}}).catch(()=>{});
+document.querySelectorAll('.footer-grid').forEach(grid=>{const copy=grid.children&&grid.children[1];if(copy&&!copy.querySelector('.footer-inline-links')){copy.innerHTML='© <span data-year>'+new Date().getFullYear()+'</span> Spray GenX LLC. Professional Painting • Refinishing • Commercial Coatings <span class="footer-inline-links"><span>•</span><a href="/gallery.html">Portfolio</a><span>•</span><a href="/photo-library.html">Image Library</a></span>';}});
 document.querySelectorAll('.socials').forEach(el=>{el.innerHTML='<a href="https://www.facebook.com/spraygenx" target="_blank" rel="noopener" aria-label="Spray GenX on Facebook">f</a>';});
 const shareUrl=location.origin+location.pathname;
 const shareText='Spray GenX LLC - Commercial, residential, and industrial painting in Northeast Ohio.';
@@ -89,7 +89,7 @@ function absoluteLatestImage(raw,pagePath){
 }
 async function fetchLatestPage(entry){
   try{
-    const response=await fetch(entry.path+(entry.path.includes('?')?'&':'?')+'sgxmeta='+Date.now());
+    const response=await fetch(entry.path,{cache:'no-cache'});
     if(!response.ok)return null;
     const html=await response.text();
     const doc=new DOMParser().parseFromString(html,'text/html');
@@ -102,7 +102,7 @@ async function fetchLatestPage(entry){
   }catch(_){return null;}
 }
 async function loadLatestItems(){
-  const response=await fetch('/sitemap.xml?ts='+Date.now());
+  const response=await fetch('/sitemap.xml',{cache:'no-cache'});
   if(!response.ok)throw new Error('Unable to load sitemap');
   const xml=new DOMParser().parseFromString(await response.text(),'application/xml');
   if(xml.querySelector('parsererror'))throw new Error('Invalid sitemap');
@@ -148,7 +148,7 @@ if(homeLatest||archiveLatest){
   }).catch(()=>{
     const fallback='<a class="latest-card" href="/restoration-projects/riley-house-twinsburg/"><span class="latest-card-image"><img loading="lazy" src="https://i0.wp.com/twinsburghistoricalsociety.org/wp-content/uploads/2023/01/69732441_469510443889708_1449842562398420992_o.jpg?resize=900%2C675&ssl=1" alt="Riley House exterior restoration"></span><span class="latest-card-body"><span class="latest-card-meta"><span class="latest-card-section">Historic Restoration</span></span><h3>Riley House Exterior Restoration</h3><p>Preservation-focused exterior restoration and field documentation in Twinsburg, Ohio.</p><span class="latest-card-arrow">Read Case Study →</span></span></a>';
     if(homeLatest)homeLatest.innerHTML=fallback;
-    if(archiveLatest)archiveLatest.innerHTML=fallback;
+    if(archiveLatest&&!archiveLatest.querySelector('.latest-card'))archiveLatest.innerHTML=fallback;
   });
 }
 
